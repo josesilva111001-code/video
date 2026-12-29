@@ -1,3 +1,74 @@
-git init
-git add .
-git status
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Ficheiros de vídeo, áudio e renders pesados (GitHub rejeita > 100 MB)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.flv
+*.wmv
+*.m4v
+*.mts
+*.m2ts
+*.prores
+*.wav
+*.flac
+*.aac
+*.mp3
+*.m4a
+*.srt
+*.vtt
+renders/
+exports/
+output/
+tmp/
+temp/
+cache/
+
+# Node.js / JavaScript / TypeScript
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python (FFmpeg wrappers, OpenCV, PyTorch, FastAPI, etc.)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Sistema operativo e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
