@@ -1,0 +1,20 @@
+{
+  "title": "Porque é que os gatos caem quase sempre de pé?",
+  "scenes": [
+    {
+      "text": "Sabias que um gato consegue rodar o corpo no ar em menos de meio segundo?",
+      "duration": 3.5,
+      "bg_color": "#1E293B"
+    },
+    {
+      "text": "Primeiro gira a cabeça e as patas da frente para alinhar com o chão.",
+      "duration": 3.5,
+      "bg_color": "#0F766E"
+    },
+    {
+      "text": "Depois acompanha com a parte de trás e amortece a queda com as patas.",
+      "duration": 3.5,
+      "bg_color": "#4338CA"
+    }
+  ]
+}
